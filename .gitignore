@@ -1,0 +1,12 @@
+.venv
+__pycache__
+glove.6B
+.idea
+trained_models
+questions-words.txt
+wordsim353.tsv
+vedomosti_news_corpus_cleaned_normalized.jsonl
+ruscorpora_upos_skipgram_300_5_2018.vec.gz
+news_upos_cbow_600_2_2018.vec.gz
+model.bin
+model_cards
